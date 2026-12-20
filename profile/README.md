@@ -2,9 +2,9 @@
 
 Accessible Canadian AI.
 
-North Router is a wholly-Canadian API that routes your inference requests to providers meeting Canadian data-residency and sovereignty requirements. Keep your existing OpenAI SDK, change one base URL, and your inference runs inside Canada.
+North Router is a wholly-Canadian API that routes your inference requests to providers meeting Canadian data-residency and sovereignty requirements. Keep your existing OpenAI or Anthropic SDK, change one base URL, and your inference runs inside Canada.
 
-**Website:** [northrouter.ca](https://northrouter.ca) · **App:** [app.northrouter.ca](https://app.northrouter.ca) · **API:** `https://api.northrouter.ca/api/v1`
+**Website:** [northrouter.ca](https://northrouter.ca) · **Docs:** [northrouter.ca/docs](https://northrouter.ca/docs) · **App:** [app.northrouter.ca](https://app.northrouter.ca) · **API:** `https://api.northrouter.ca/api/v1`
 
 ## How it works
 
@@ -24,7 +24,7 @@ Sovereignty and tenancy are not the same thing. North Router forwards requests o
 
 ## The API
 
-Drop-in and OpenAI-compatible. Chat, completions, and embeddings, with a per-request residency policy (`domestic`, `sovereign`, `sovereign_model`).
+Drop-in and wire-compatible with both the OpenAI API (chat completions and the Responses API) and the Anthropic Messages API. Streaming and tool calling work as-is. Chat, completions, and embeddings, with a per-request residency policy (`domestic`, `sovereign`, `sovereign_model`).
 
 ```python
 from openai import OpenAI
